@@ -79,10 +79,12 @@ Consistency over perfection. 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
