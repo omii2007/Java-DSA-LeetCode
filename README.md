@@ -78,6 +78,7 @@ Consistency over perfection. 🚀
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
@@ -88,6 +89,7 @@ Consistency over perfection. 🚀
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
@@ -103,4 +105,8 @@ Consistency over perfection. 🚀
 | ------- | ------- |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 <!---LeetCode Topics End-->
