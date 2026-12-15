@@ -83,6 +83,7 @@ Consistency over perfection. 🚀
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
@@ -93,6 +94,7 @@ Consistency over perfection. 🚀
 | [0066-plus-one](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 ## Matrix
@@ -111,4 +113,8 @@ Consistency over perfection. 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 <!---LeetCode Topics End-->
