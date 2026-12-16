@@ -89,6 +89,7 @@ Consistency over perfection. 🚀
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
+| [1929-concatenation-of-array](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,6 +111,7 @@ Consistency over perfection. 🚀
 | ------- | ------- |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
+| [1929-concatenation-of-array](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
