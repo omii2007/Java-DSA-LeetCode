@@ -81,6 +81,7 @@ Consistency over perfection. 🚀
 | [0066-plus-one](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
+| [0636-exclusive-time-of-functions](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
@@ -113,6 +114,7 @@ Consistency over perfection. 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0636-exclusive-time-of-functions](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0636-exclusive-time-of-functions/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
