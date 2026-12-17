@@ -78,6 +78,7 @@ Consistency over perfection. 🚀
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
@@ -102,6 +103,7 @@ Consistency over perfection. 🚀
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
@@ -109,6 +111,7 @@ Consistency over perfection. 🚀
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [1929-concatenation-of-array](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
