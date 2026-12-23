@@ -85,6 +85,7 @@ Consistency over perfection. 🚀
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0636-exclusive-time-of-functions](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
+| [0885-spiral-matrix-iii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0885-spiral-matrix-iii/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -108,6 +109,7 @@ Consistency over perfection. 🚀
 | [0059-spiral-matrix-ii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
+| [0885-spiral-matrix-iii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0885-spiral-matrix-iii/) | Medium |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 ## Simulation
@@ -117,6 +119,7 @@ Consistency over perfection. 🚀
 | [0059-spiral-matrix-ii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
+| [0885-spiral-matrix-iii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0885-spiral-matrix-iii/) | Medium |
 | [1929-concatenation-of-array](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
