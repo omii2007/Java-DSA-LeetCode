@@ -81,6 +81,7 @@ Consistency over perfection. 🚀
 | [0054-spiral-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0066-plus-one](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0073-set-matrix-zeroes](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0636-exclusive-time-of-functions](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0636-exclusive-time-of-functions/) | Medium |
@@ -107,6 +108,7 @@ Consistency over perfection. 🚀
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [0885-spiral-matrix-iii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0885-spiral-matrix-iii/) | Medium |
@@ -130,4 +132,8 @@ Consistency over perfection. 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0073-set-matrix-zeroes](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
 <!---LeetCode Topics End-->
