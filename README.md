@@ -83,6 +83,7 @@ Consistency over perfection. 🚀
 | [0066-plus-one](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0636-exclusive-time-of-functions](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0867-transpose-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0867-transpose-matrix/) | Easy |
@@ -136,4 +137,8 @@ Consistency over perfection. 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
