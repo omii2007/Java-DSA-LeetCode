@@ -80,6 +80,7 @@ Consistency over perfection. 🚀
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0054-spiral-matrix](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0054-spiral-matrix/) | Medium |
+| [0055-jump-game](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0055-jump-game/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0066-plus-one](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -133,6 +134,7 @@ Consistency over perfection. 🚀
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0055-jump-game/) | Medium |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -146,4 +148,8 @@ Consistency over perfection. 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0055-jump-game](https://github.com/omii2007/Java-DSA-LeetCode/tree/main/0055-jump-game/) | Medium |
 <!---LeetCode Topics End-->
